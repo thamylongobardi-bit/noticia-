@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Site Semântico</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+        header, footer { background: #333; color: white; padding: 1rem; text-align: center; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; }
+        main { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        article { margin-bottom: 40px; }
+        aside { background: #f4f4f4; padding: 15px; margin-top: 20px; border-left: 4px solid #333; }
+        figure { text-align: center; background: #eee; padding: 10px; margin: 20px 0; }
+        figcaption { font-size: 0.9rem; color: #555; }
+    </style>
+</head>
+<body>
+
+    <!-- <header>: Cabeçalho principal do site -->
+    <header>
+        <h1>BTS Universe</h1>
+        
+        <!-- <nav>: Bloco de links de navegação global -->
+        <nav>
+            <a href="../index.html">Notícias</a> | 
+            <a href="sobre.html">Sobre o BTS</a> | 
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <!-- <main>: Conteúdo principal e exclusivo desta página -->
+    <main>
+
+        <!-- <section>: Agrupa conteúdos relacionados ao mesmo tema (Notícias) -->
+        <section id="noticias">
+            <h2>Últimas Notícias</h2>
+
+            <!-- <article>: Um conteúdo completo e independente (um post, uma notícia) -->
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>BTS anuncia novos projetos para 2026</h3>
+                    <p>Publicado em: <time datetime="2026-05-20">20 de Maio de 2026</time></p>
+                </header>
+
+                <p>O grupo BTS continua conquistando fãs ao redor do mundo com novos conteúdos e projetos especiais. Os integrantes destacaram que a <mark>conexão com o ARMY</mark> continua sendo a maior inspiração para suas músicas e apresentações.</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="../img/bts +.png" alt="Integrantes do BTS em apresentação" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Figura 1: BTS durante uma apresentação especial para fãs internacionais.</figcaption>
+                </figure>
+
+                <p>Os fãs aguardam ansiosamente novas músicas, shows e conteúdos exclusivos do grupo.</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver mais informações</summary>
+                    <p>Os novos projetos incluem documentários, conteúdos digitais e possíveis apresentações internacionais previstas para este ano.</p>
+                </details>
+            </article>
+            
+        </section>
+
+        <!-- <aside>: Conteúdo periférico, que complementa o principal (como uma barra lateral) -->
+        <aside>
+            <h3>Você sabia?</h3>
+            <p>O BTS estreou em 2013 e rapidamente se tornou um dos maiores grupos de K-pop do mundo, conquistando milhões de fãs conhecidos como ARMY.</p>
+        </aside>
+
+    </main>
+
+    <!-- <footer>: Rodapé com informações de copyright, autor ou contato -->
+    <footer>
+        <p>&copy; 2026 BTS Universe. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+,3
